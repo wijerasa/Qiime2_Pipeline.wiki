@@ -1,4 +1,4 @@
-# Install Qiime2
+### Install Qiime2
 
 Run the following command to install Qiime2 on your computer.
 
@@ -15,3 +15,11 @@ For Linux OS:
 bash ./Scripts/1-download_software_Linux_OS.sh
 
 ```
+
+### Activate Qiime2 environment
+
+```bash
+source activate qiime2-2018.2
+
+```
+
