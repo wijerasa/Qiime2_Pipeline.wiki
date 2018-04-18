@@ -1,9 +1,17 @@
 # Install Qiime2
 
+Run the following command to install Qiime2 on your computer.
+
+For MAC OS: 
+
 ```bash
-wget http://www.mothur.org/w/images/d/d6/MiSeqSOPData.zip  
+bash ./Scripts/1-download_software_MAC_OS.sh
 
 ```
+
+For Linux OS:
+
 ```bash
-unzip -j  MiSeqSOPData.zip
+bash ./Scripts/1-download_software_Linux_OS.sh
+
 ```
