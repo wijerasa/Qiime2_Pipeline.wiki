@@ -29,3 +29,10 @@ source activate qiime2-2018.2
 pip install multiqc
 
 ```
+
+### Step 3: Install Cutadapt
+
+```bash
+pip install cutadapt
+
+```
