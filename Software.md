@@ -30,7 +30,7 @@ pip install multiqc
 
 ```
 
-### Step 3: Install Cutadapt
+### Step 4: Install Cutadapt
 
 ```bash
 pip install cutadapt
