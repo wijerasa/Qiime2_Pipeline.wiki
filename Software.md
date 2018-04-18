@@ -23,3 +23,9 @@ source activate qiime2-2018.2
 
 ```
 
+### Install MultiQC
+
+```bash
+pip install multiqc
+
+```
