@@ -5,7 +5,7 @@
 02. [Quality Checking](https://github.com/wijerasa/Qiime2_Pipeline/wiki/02.-Quality-Checking)
 03. [Illumina Adapter removal](https://github.com/wijerasa/Qiime2_Pipeline/wiki/03.-Illumina-Adapter-removal)
 04. [Sequence Primer Removal](https://github.com/wijerasa/Qiime2_Pipeline/wiki/04.-Sequence-Primer-Removal)
-05. [Import to Qiime]()
+05. [Import to Qiime](https://github.com/wijerasa/Qiime2_Pipeline/wiki/05.-Import-to-Qiime)
 06. [Demultiplexed Statistics]()
 07. [De nosing Data]()
 08. [Phylogenetic Tree]()
