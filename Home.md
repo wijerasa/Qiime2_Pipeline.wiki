@@ -1,3 +1,4 @@
+
 # 16s Microbiome Analysis with Qiime2
 
 01. Software
@@ -11,3 +12,9 @@
 09. Alpha Beta Diversity
 10. Alpha Rarefaction
 11. Taxonomy Analysis
+
+Get the repository to your local machine
+
+```bash
+git clone https://github.com/wijerasa/Qiime2_Pipeline.git
+```
