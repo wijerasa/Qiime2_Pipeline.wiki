@@ -7,7 +7,7 @@
 04. [Sequence Primer Removal](https://github.com/wijerasa/Qiime2_Pipeline/wiki/04.-Sequence-Primer-Removal)
 05. [Import to Qiime](https://github.com/wijerasa/Qiime2_Pipeline/wiki/05.-Import-to-Qiime)
 06. [Demultiplexed Statistics](https://github.com/wijerasa/Qiime2_Pipeline/wiki/06.-Demultiplexed-Statistics)
-07. [De nosing Data]()
+07. [De nosing Data](https://github.com/wijerasa/Qiime2_Pipeline/wiki/07.-De-nosing-Data)
 08. [Phylogenetic Tree]()
 09. [Alpha Beta Diversity]()
 10. [Alpha Rarefaction]()
