@@ -10,7 +10,7 @@
 07. [De nosing Data](https://github.com/wijerasa/Qiime2_Pipeline/wiki/07.-De-nosing-Data)
 08. [Phylogenetic Tree](https://github.com/wijerasa/Qiime2_Pipeline/wiki/08.-Phylogenetic-Tree)
 09. [Alpha Beta Diversity](https://github.com/wijerasa/Qiime2_Pipeline/wiki/08.-Phylogenetic-Tree)
-10. [Alpha Rarefaction]()
+10. [Alpha Rarefaction](https://github.com/wijerasa/Qiime2_Pipeline/wiki/10.-Alpha-Rarefaction)
 11. [Taxonomy Analysis]()
 
 Get the repository to your local machine
