@@ -1,7 +1,7 @@
 
 # 16s Microbiome Analysis with Qiime2
 
-01. Software
+01. [Software](https://github.com/wijerasa/Qiime2_Pipeline/wiki/01.-Software)
 02. Quality Checking
 03. Illumina Adapter removal
 04. Sequence Primer Removal
